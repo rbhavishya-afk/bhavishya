@@ -1,0 +1,7 @@
+TITANIC EXPLORATORY DATA ANALYSIS - KEY INSIGHTS
+
+* Data Scale: The Titanic dataset contains 891 passenger records across 12 unique features.
+* Survival Rate Imbalance: Only 38.4% of the passengers survived the disaster, while 61.6% perished.
+* Gender Bias in Survival: Females had a remarkably higher survival rate (~74.2%) compared to males (~18.9%), strongly confirming historical maritime protocol.
+* Socioeconomic Impact: Class status was a major factor. First-class passengers had a survival rate over 62%, while third-class passengers had the lowest survival rate at roughly 24.2%.
+* Data Cleaning Interventions: The 'Age' column was missing 177 values, which were successfully imputed using the median age of 28. The 'Cabin' column was missing over 77% of its data, making it unsuitable for modeling without extreme transformation.
